@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:50:58.496Z",
+  "updatedAt": "2026-12-16T18:26:36.148Z",
   "products": [
     {
       "id": "9e6f6c17-b137-438f-80c3-b1d83fc7a42b",
@@ -8,8 +8,13 @@
       "description": "",
       "price": 250,
       "stock": 2,
-      "image": "",
-      "photos": [],
+      "image": "/api/images/93e59b1b-5a1d-4a12-98c3-a2f4e426e183.jpg",
+      "photos": [
+        "/api/images/93e59b1b-5a1d-4a12-98c3-a2f4e426e183.jpg",
+        "/api/images/b2d00b88-9607-458d-8089-a94c29b08be0.jpg",
+        "/api/images/0006f339-62f6-47bf-a770-726a784adc68.jpg",
+        "/api/images/840f5ea6-c30f-4494-b1d7-e5cc1f4f85c7.jpg"
+      ],
       "specifications": ""
     },
     {
