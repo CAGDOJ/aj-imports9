@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-11-23T19:22:32.629Z",
+  "updatedAt": "2026-12-16T07:50:58.496Z",
   "products": [
+    {
+      "id": "9e6f6c17-b137-438f-80c3-b1d83fc7a42b",
+      "name": "GT5 MINI FEMININO - A PROVA D’ÁGUA 🌸💦",
+      "category": "Feminino",
+      "description": "",
+      "price": 250,
+      "stock": 2,
+      "image": "",
+      "photos": [],
+      "specifications": ""
+    },
     {
       "id": "9dd98227-4a97-4032-a82c-b81b6e1af506",
       "name": "SU01 COM GPS",
