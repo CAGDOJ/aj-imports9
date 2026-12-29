@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-16T18:26:36.148Z",
+  "updatedAt": "2026-12-29T18:24:22.467Z",
   "products": [
+    {
+      "id": "450b3114-1021-4ab6-a604-90076e7bf331",
+      "name": "W1O PRO MINI 41MM FEMININO  - PRETO, PRATA E DOURADO",
+      "category": "SMARTWATCH",
+      "description": "O novo  W10 PRO Mini, Series 10 tem um design compacto que se encaixa perfeitamente no seu pulso, além de ser o perfeito series 10 com tamanho de 41mm. A tela AMOLED de altíssima resolução e impressionante em cor e clareza. Funções atualizadas como CHAT GPT, TRADUÇÃO SIMULTANEA EM VARIOS IDIOMAS, e 1GB de memória interna para você armazenar fotos, vídeos e suas músicas preferidas para ouvir direto no seu fone de ouvido. \n\n* Chat GPT\n\n* Tradutor de idiomas\n\n* 1GB de memória interna\n\n* Álbum de fotos\n\n* Armazenamento de músicas\n\n* Conexão com fone bluethoo\n\n* Gravador de voz\n\n* Siri\n\n* Função anti- enjoo para viagens longas\n\n* Bússola\n\n* Faz e recebe ligações \n\n* Movimento dois gestos\n\n* Medidor de decibéis\n\n* GPS (pareado com celular)\n\n* Ilha dinâmica\n\n* NFC para abertura de fechaduras eletrônicas\n\n* Modo Saúde: monitoramento da temperatura corporal, ECG, oxímetro, monitor cardíaco, pressão arterial e monitoramento do sono \n\n • Processador Dual core\n\n \n\nESPECIFICAÇÕES\n\nTamanho: 41mm\n\nResistencia: IP68\n\nBateria: 190mAh\n\nResolução: 1.85 inch AMOLED screen,  390*450 pixel\n\nEspessura: 9,5mm\n\nApp: MactivePro",
+      "price": 219,
+      "stock": 7,
+      "image": "",
+      "photos": [],
+      "specifications": "Tamanho: 41mm\n\nResistencia: IP68\n\nBateria: 190mAh ( 2 a 4 dias ) uso moderado\n\nResolução: 1.85 inch AMOLED screen,  390*450 pixel\n\nEspessura: 9,5mm\n\nApp: MactivePro"
+    },
     {
       "id": "9e6f6c17-b137-438f-80c3-b1d83fc7a42b",
       "name": "GT5 MINI FEMININO - A PROVA D’ÁGUA 🌸💦",
@@ -21,7 +32,7 @@
       "id": "9dd98227-4a97-4032-a82c-b81b6e1af506",
       "name": "SU01 COM GPS",
       "category": "Smartwatch",
-      "description": "Smartwatch SU01 – Tecnologia, estilo e praticidade no seu dia a dia. \n\n✔ Tela AMOLED de alta definição com cores vibrantes.\n✔ Faz e recebe chamadas via Bluetooth.\n✔ Recebe notificações de WhatsApp, Instagram e outros aplicativos.\n✔ Armazenamento interno para músicas.\n✔ Monitoramento de frequência cardíaca, sono e atividades físicas.\n✔ Diversos modos de esporte.\n✔ Resistência à água (uso diário).\n✔ Bateria de longa duração.\n✔ Mostradores personalizáveis.\n\nSe você é amante de tecnologia e é esportista, esse modelo é ideal para você. Pois é o mais completo do mercado! \n\n📦 Produto novo com garantia de 90 dias\n🚚 Enviamos para todo o Pará\n✅ Entrega grátis em Belém",
+      "description": "Smartwatch SU01 MASCULINO  – Tecnologia, estilo e praticidade no seu dia a dia. \n\n✔ Tela AMOLED de alta definição com cores vibrantes.\n✔ Faz e recebe chamadas via Bluetooth.\n✔ Recebe notificações de WhatsApp, Instagram e outros aplicativos.\n✔ Armazenamento interno para músicas. 1GB \n✔ Monitoramento de frequência cardíaca, sono e atividades físicas.\n✔ Diversos modos de esporte.\n✔ Resistência à água AVANÇADO 3 ATM\n✔ Bateria de longa duração + 7 DIAS \n✔ Mostradores personalizáveis.\n\nSe você é amante de tecnologia e é esportista, esse modelo é ideal para você. Pois é o mais completo do mercado! \n\n📦 Produto novo com garantia de 90 dias\n🚚 Enviamos para todo o Pará\n✅ Entrega grátis em Belém",
       "price": 389.99,
       "stock": 1,
       "image": "/api/images/be9f1321-ec55-416d-b0b8-5e12e4c919d1.jpg",
@@ -33,7 +44,7 @@
         "/api/images/0852c495-37fd-44c9-aae9-93928a857938.jpg",
         "/api/images/0489623b-f986-4281-bb66-db464720bfa5.jpg"
       ],
-      "specifications": ""
+      "specifications": "CPU: JL7012F7\n\nBateria: 400mAh\n\nTela: 1.43 inchAMOLED 466*466\n\nTamanho: 47.4*47.4*12.1mm\n\n3ATM\n\nAPP: MActive Pro"
     },
     {
       "id": "bb578388-bbe2-43fe-8107-a110d0c8d5f0",
@@ -55,9 +66,9 @@
     },
     {
       "id": "d2b56f3c-0e1d-4f8a-8a94-136868e19f2d",
-      "name": "W11 MINI 42mm FEMININO",
+      "name": "W11 MINI 42mm FEMININO SERIES 11 - PRETO, PRATA E DOURADO",
       "category": "SMARTWATCH",
-      "description": "Smartwatch W11 Mini – O queridinho da categoria! ⌚✨\n\n•  Faz e recebe ligações\n•  Mostra notificações do WhatsApp e redes sociais\n•  Mede batimentos, oxigênio, pressão e sono\n•  Conta passos, calorias e monitora treinos\n•  Controla músicas e tira fotos no celular\n•  Permite colocar sua foto na tela\n•  Design compacto e leve",
+      "description": "O W11 Mini vai conquistar seus clientes com o equilíbrio perfeito entre tecnologia e design compacto.\n\nPertencente à nova linha Séries 11 da Microwear, o W11 Mini combina funções inteligentes, desempenho fluido e tela IPS HD de 1.85”, entregando tudo o que um smartwatch moderno precisa ter — e muito mais.\n\n \nCom Chat GPT integrado, respostas ao WhatsApp e comandos por voz “Hey Michael”, ele é o assistente perfeito no seu pulso.\n\n - Responde WhatsApp ( FUNÇÃO 2026 )\n\n - +10 Modos de esporte: Corrida, Academia, ciclismo, esteira, caminhada e etc..\n\n - Chat GPT\n\n - Faz e recebe ligações\n\n - Recebe notificações\n\n - Clima\n\n - Ilha Dinâmica\n\n - Assistente de voz “Hey Michael”\n\n - Modo Saúde completo\n\n - Oxímetro\n\n - Frequência cardíaca 24h\n\n - Pressão arterial\n\n - Temperatura corporal\n\n - Monitoramento do sono\n\n - Ciclo feminino\n\n - Modo esporte\n\n - Controle de câmera por Bluetooth\n\n - Calculadora\n\n - Tradutor de idiomas\n\n - Cronômetro e temporizador\n\n - Bússola\n\n - Lanterna\n\n - Despertador\n\n - Controle de música\n\n - Modo respiração guiada",
       "price": 289.9,
       "stock": 5,
       "image": "/api/images/b930465e-b8a7-4c53-be3a-befc5e0c113f.jpg",
@@ -71,7 +82,7 @@
         "/api/images/60084f34-9708-4819-810c-9e695dfa86d1.jpg",
         "/api/images/775fd997-f110-4867-af46-9327821f9a95.jpg"
       ],
-      "specifications": ""
+      "specifications": "Bateria: 230mAh ( 3 A 5 DIAS )\n\nTamanho: 42mm\n\nTela: 1.85” IPS HD (320x380px)\n\nArmazenamento interno: 1GB ( para vídeos e fotos )\n\nApp: MActivePro\n\nResistência: IP68"
     }
   ]
 }
